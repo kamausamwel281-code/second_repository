@@ -1,0 +1,9 @@
+Open terminal 
+type cd development/ft-17/mod1/second_repo/
+Write the command git init
+Then make a .txt file 
+Write the text
+Untrack it by writing git add .
+Then write git commit -m "THE MESSAGE"
+Make a new repository in github 
+Push the .txt to github
