@@ -7,3 +7,4 @@ Untrack it by writing git add .
 Then write git commit -m "THE MESSAGE"
 Make a new repository in github 
 Push the .txt to github
+
